@@ -3,6 +3,7 @@
 > We are all now connected by the Internet, like Neurons in a giant brain. _Stephen Hawking_
 
 # N Teams App for Social Neural Networks
+[Live PoC](http://teamhub.w3ai.net)
 
 Here are Simple n Teams Project & Service Templates:
 
