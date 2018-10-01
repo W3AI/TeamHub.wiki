@@ -4,9 +4,10 @@
 
 # N Teams App for Social Neural Networks
 
-Here are Simple n Teams Project and Service Templates:
+Here are Simple n Teams Project & Service Templates:
 
-## nt Project Template
+## N Teams Project Template
+![Simple n Teams Project Template](https://tcp1pnet.files.wordpress.com/2018/10/nt-project-template-g.jpg)
 
-
-## nt Service Template
+## N Teams Service Template
+![Simple n Teams Service Template](https://tcp1pnet.files.wordpress.com/2018/10/nt-service-template-g.jpg)
