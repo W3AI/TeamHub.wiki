@@ -2,7 +2,7 @@
 
 > We are all now connected by the Internet, like Neurons in a Giant Brain. _Stephen Hawking_
 
-# nTeams Web Dev App for Business Neural Networks
+# nTeams Web Dev App for Web Neural Networks
 [Live PoC nGene Web Dev App](http://teamhub.w3ai.net)
 
 Here are simple nGene & nProject spreadsheet templates:
