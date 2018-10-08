@@ -1,4 +1,4 @@
-# The Internet Brain Project - nTeams nGenes
+# The Internet Brain Project - nTeams x nGenes
 
 > We are all now connected by the Internet, like Neurons in a Giant Brain. _Stephen Hawking_
 
