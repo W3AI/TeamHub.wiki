@@ -1,6 +1,6 @@
 # The Internet Brain Project
 
-> We are all now connected by the Internet, like Neurons in a giant brain. _Stephen Hawking_
+> We are all now connected by the Internet, like Neurons in a Giant Brain. _Stephen Hawking_
 
 # nTeams App for Business Neural Networks
 [Live PoC](http://teamhub.w3ai.net)
