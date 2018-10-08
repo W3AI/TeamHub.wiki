@@ -7,8 +7,8 @@
 
 Here are simple nGene & nProject spreadsheet templates:
 
-## nProject Template
-![Simple n Teams Project Template](https://tcp1pnet.files.wordpress.com/2018/10/nt-project-template-g.jpg)
+## nGene Form
+![Simple nGene Form](https://tcp1pnet.files.wordpress.com/2018/10/ngene-form-v0-2.png)
 
-## nGene Template
-![Simple n Teams Service Template](https://tcp1pnet.files.wordpress.com/2018/10/nt-service-template-g.jpg)
+## nProject Form
+![Simple nProject Form](https://tcp1pnet.files.wordpress.com/2018/10/nproject-form-v0-2.png)
