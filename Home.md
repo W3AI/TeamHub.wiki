@@ -2,10 +2,10 @@
 
 > We are all now connected by the Internet, like Neurons in a Giant Brain. _Stephen Hawking_
 
-# nTeams App for Business Neural Networks
+# nTeams & nGenes Web Dev App for Business Neural Networks
 [Live PoC](http://teamhub.w3ai.net)
 
-Here are Simple n Teams Project & Service Templates:
+Here are simple nGene & nProject spreadsheet templates:
 
 ## nProject Template
 ![Simple n Teams Project Template](https://tcp1pnet.files.wordpress.com/2018/10/nt-project-template-g.jpg)
